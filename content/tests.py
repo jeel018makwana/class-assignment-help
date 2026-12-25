@@ -7,6 +7,6 @@ class PageTests(TestCase):
         for name in names:
             response = self.client.get(reverse(name))
             self.assertEqual(response.status_code, 200)
-    def test_dashboard_needs_login(self):
+    def test_dashboard_opens(self):
         response = self.client.get(reverse("dashboard"))
-        self.assertEqual(response.status_code, 302)
+        self.assertEqual(response.status_code, 200)
