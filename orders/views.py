@@ -4,4 +4,4 @@ def my_orders(request):
     return render(request, "orders/my_orders.html")
 
 def submit_order(request):
-    return render(request, "coming_soon.html", {"title": "Submit order"})
+    return render(request, "coming_soon.html", {"title": "Submit Order"})

@@ -1,35 +1,12 @@
 .site-nav {
-    background-color: #541111;
+    background-color: #611717;
 }
 
-.top-bar,
-.site-footer {
-    background-color: #420303;
+.top-bar, .site-footer {
+    background-color: #470909;
     color: #fff;
-    text-align:right ;
 }
 
-.site-folder a{
-    color: #f5afaf;
-}
-
-.hero{
-    background-color: #541111;
-    color: #fff;
-    padding: 80px 0;
-    border-top: 3px solid #fdd894;
-}
-
-.soft-bg{
-    background-color: #faf1f1;
-}
-
-.service-box{
-    border-top: 3px solid #541111;
-    padding-top: 15px;
-}
-
-.btn-main, .btn-main:hover{
-    background-color: #541111;
-    color: #fff;
+.site-footer a{
+    color: #ffd27f;
 }
