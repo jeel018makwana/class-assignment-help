@@ -10,3 +10,24 @@
 .site-footer a{
     color: #ffd27f;
 }
+
+.hero{
+    background-color: #621718;
+    color: #fff;
+    padding: 80px 0;
+    border-top: 4px solid #ffd27f;
+}
+
+.soft-bg {
+    background-color: #faf1f1;
+}
+
+.service-box {
+    border-top: 3px solid #8e2424;
+    padding-top: 15px;
+}
+
+.btn-main, .btn-main:hover{
+    background-color: #8e2424;
+    color: #fff;
+}
