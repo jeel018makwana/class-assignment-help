@@ -5,6 +5,7 @@
 .top-bar, .site-footer {
     background-color: #470909;
     color: #fff;
+    text-align: right;
 }
 
 .site-footer a{
